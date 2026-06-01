@@ -5,7 +5,6 @@ import matplotlib.pyplot as plt
 
 students = []
 
-
 # 1. STUDENT REGISTRATION
 def registration():
 
@@ -145,7 +144,6 @@ print("Total Fee =", total)
 
 # 6. FILE HANDLING
 def filehandling():
-
 
 print("\n--- File Handling ---")
  
